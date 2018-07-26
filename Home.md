@@ -1,3 +1,10 @@
 Welcome to the UCLCampus wiki!
 
-L’application UCLCampus doit être une application mobile permettant une gestion et une organisation intuitive, efficace de la vie d’un étudiant au sein d’un campus universitaire de l’UCL. L’application UCLCampus peut répondre à ces besoins en faisant l’interface entre l’agenda natif des smartphones et les événements que les étudiants choisissent de vivre quotidiennement.  Une première partie de l’application sera consacrée aux études, elle comprendra tous les événements liés à la scolarité des étudiants tels que les horaires de cours, réunions de groupes, remise de travaux et les résultats.  Une deuxième partie de l’application sera consacrée aux événements ayant lieu sur le campus universitaire tels que les conférences, activités estudiantines, soirées, activités sportives et les repas de cours. L’idée est de permettre aux étudiants d’être informés de tous les événements du campus en un seul mouvement de doigt. Ils pourront organiser et mettre à jour leur agenda électronique simplement et intuitivement. L'application permettra de centraliser l'ensemble des informations utiles à la vie sur le campus.
+L'application Stud@UCLouvain est une application mobile multiplateforme et Open Source développée par des étudiants pour les étudiants.  Cette application a été réalisée par des étudiants en informatique de l'UCLouvain dans le cadre de différents travaux de fin d'études, sous la coordination du Professeur Yves Deville.
+Son but est de permetttre une gestion et une organisation intuitive, efficace de la vie d’un étudiant au sein d’un campus universitaire de l’UCL par la centralisation d'un ensemble d'informations utiles.
+
+Développeurs: Daubry Benjamin et Marchesini Bruno (2017-2018); Jérôme Lemaire et Corentin Lamy (2016-2017); Lacasse Baptiste et Moyaux Arnold (2015-2016).
+
+Ce projet est sous licence GPL 3.0.
+
+Si vous souhaitez participer au développement de ce projet ou proposer des idées d'extensions, merci de contacter StudUCLouvain@UCLouvain.be " 
